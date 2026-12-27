@@ -1,5 +1,10 @@
 # PULSE — Feedback Intelligence Studio
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 Day 13 of the 60-Day End-of-Year Project Marathon.
 
 A premium, editorial-style Streamlit app for text sentiment classification using a **Multinomial Naive Bayes classifier implemented from scratch with NumPy**. No SciPy, scikit-learn, API key, or external dataset is required.
